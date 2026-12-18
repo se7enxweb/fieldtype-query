@@ -1,13 +1,14 @@
 {
-    "name": "ibexa/fieldtype-query",
+    "name": "se7enxweb/fieldtype-query",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "description": "Ibexa Field Type that defines a query.",
     "replace": {
-        "ezsystems/ezplatform-query-fieldtype": "*"
+        "ezsystems/ezplatform-query-fieldtype": "*",
+        "ibexa/fieldtype-query": "*"
     },
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ext-json": "*",
         "ibexa/admin-ui": "~6.0.x-dev",
         "ibexa/content-forms": "~6.0.x-dev",
