@@ -5,7 +5,7 @@
     "description": "Ibexa Field Type that defines a query.",
     "replace": {
         "ezsystems/ezplatform-query-fieldtype": "*",
-        "ibexa/fieldtype-query": "*"
+        "ibexa/fieldtype-query": "^6.0"
     },
     "require": {
         "php": ">=8.4",

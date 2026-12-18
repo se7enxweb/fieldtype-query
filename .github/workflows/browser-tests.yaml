@@ -8,6 +8,7 @@ on:
 
 jobs:
     query-fieldtype:
+        if: github.repository_owner == 'ibexa'
         name: "Page Builder browser tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
