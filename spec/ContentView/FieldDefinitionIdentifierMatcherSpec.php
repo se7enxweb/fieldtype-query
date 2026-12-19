@@ -45,7 +45,7 @@ final class FieldDefinitionIdentifierMatcherSpec extends ObjectBehavior
         $matcher->setRepository($repository);
         $matcher->setMatchingConfig($matchingConfig);
 
-        return  $matcher;
+        return $matcher;
     }
 
     public function let(
