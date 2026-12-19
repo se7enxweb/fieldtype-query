@@ -1,7 +1,7 @@
 parameters:
 	ignoreErrors:
 		-
-			message: '#^Parameter \#1 \$href of method Ibexa\\Rest\\RequestParser\:\:parseHref\(\) expects string, string\|null given\.$#'
+			message: '#^Parameter \#1 \$href of method Ibexa\\Rest\\RequestParser\:\:parseHref\(\) expects string, bool\|float\|int\|string\|null given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/bundle/Controller/QueryFieldRestController.php
@@ -29,6 +29,12 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: src/bundle/DependencyInjection/Compiler/QueryTypesListPass.php
+
+		-
+			message: '#^Method Ibexa\\Bundle\\FieldTypeQuery\\DependencyInjection\\IbexaFieldTypeQueryExtension\:\:load\(\) has parameter \$configs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/DependencyInjection/IbexaFieldTypeQueryExtension.php
 
 		-
 			message: '#^Parameter \#1 \$input of static method Symfony\\Component\\Yaml\\Yaml\:\:parse\(\) expects string, string\|false given\.$#'
@@ -65,6 +71,12 @@ parameters:
 			identifier: missingType.generics
 			count: 1
 			path: src/lib/FieldType/Form/QueryFieldFormType.php
+
+		-
+			message: '#^PHPDoc tag @implements contains generic type Symfony\\Component\\Form\\DataTransformerInterface\<mixed, string\|null\> but interface Symfony\\Component\\Form\\DataTransformerInterface is not generic\.$#'
+			identifier: generics.notGeneric
+			count: 1
+			path: src/lib/FieldType/Mapper/ParametersTransformer.php
 
 		-
 			message: '#^Generator expects key type string, string\|null given\.$#'
@@ -131,3 +143,4 @@ parameters:
 			identifier: missingType.iterableValue
 			count: 1
 			path: src/lib/QueryFieldService.php
+
