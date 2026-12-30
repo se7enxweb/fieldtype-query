@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/fieldtype-query",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "type": "ibexa-bundle",
     "description": "Ibexa Field Type that defines a query.",
     "replace": {
@@ -43,7 +43,6 @@
         "se7enxweb/fieldtype-richtext": "^5.0.11.1",
         "se7enxweb/http-cache": "^5.0.11.1",
         "se7enxweb/notifications": "^5.0.11.1",
-        "se7enxweb/phpstan": "^5.0.11.1",
         "se7enxweb/rector": "^5.0.11.1",
         "se7enxweb/search": "^5.0.11.1",
         "se7enxweb/twig-components": "^5.0.11.1",
