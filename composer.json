@@ -40,8 +40,6 @@
     "require-dev": {
         "ibexa/code-style": "~2.3.1",
         "ibexa/design-engine": "~6.0.x-dev",
-        "ibexa/design-system-twig": "~6.0.x-dev",
-        "ibexa/doctrine-migrations": "~6.0.x-dev",
         "ibexa/doctrine-schema": "~6.0.x-dev",
         "ibexa/fieldtype-richtext": "~6.0.x-dev",
         "ibexa/http-cache": "~6.0.x-dev",
@@ -53,7 +51,9 @@
         "phpspec/phpspec": "^7.1 || ^8.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
-        "phpstan/phpstan-symfony": "^2.0"
+        "phpstan/phpstan-symfony": "^2.0",
+        "se7enxweb/design-system-twig": "^6.0.0.2",
+        "se7enxweb/doctrine-migrations": "^6.0.0.2"
     },
     "scripts": {
         "fix-cs": "php-cs-fixer fix --config=.php-cs-fixer.php -v --show-progress=dots",
